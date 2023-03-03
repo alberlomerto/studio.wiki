@@ -1,0 +1,14 @@
+Welcome to the studio wiki!
+
+GitHub è una piattaforma di hosting per repository Git, il sistema di controllo versione distribuito. È utilizzato principalmente per la gestione del codice sorgente di un progetto software, ma può anche essere utilizzato per qualsiasi tipo di file.
+
+Ecco come funziona GitHub:
+
+Creazione di un repository: Per iniziare a utilizzare GitHub, devi creare un repository (o repo) che conterrà i tuoi file. Un repository è semplicemente una cartella in cui puoi salvare tutti i tuoi file.
+Git: GitHub utilizza il sistema di controllo versione distribuito Git per gestire i tuoi file. Git tiene traccia di tutte le modifiche apportate ai file e consente di tornare a una versione precedente in qualsiasi momento.
+Aggiunta dei file al repository: Una volta che hai creato un repository, puoi aggiungere file al tuo repository. Puoi aggiungere i file direttamente dalla tua macchina locale o utilizzando Git per caricare i file sul repository.
+Collaborazione: Uno dei principali vantaggi di GitHub è la possibilità di collaborare facilmente con altre persone. Puoi invitare altre persone a contribuire al tuo progetto, permettendo loro di modificare i tuoi file o suggerire modifiche tramite le cosiddette pull request.
+Gestione delle issue: GitHub offre anche la possibilità di gestire le issue, che sono semplicemente problemi o miglioramenti che hai individuato nel tuo progetto. Puoi assegnare issue a te stesso o ad altri membri del team, e monitorare lo stato di ciascuna issue.
+Branching e merging: GitHub ti consente di creare branch separati, ovvero ramificazioni del codice principale, per lavorare su nuove funzionalità o correzioni di bug senza interferire con il lavoro degli altri. Una volta completata la modifica, puoi quindi unire (merge) il nuovo codice nel branch principale.
+Integrazione continua: GitHub ti consente di utilizzare strumenti di integrazione continua per verificare automaticamente ogni modifica al tuo codice, al fine di garantire che non ci siano problemi o errori.
+In sintesi, GitHub è una piattaforma di hosting per i tuoi repository Git, che ti consente di collaborare con altri membri del team, gestire issue, creare branch separati e utilizzare strumenti di integrazione continua.
