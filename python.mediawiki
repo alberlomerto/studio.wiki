@@ -1,0 +1,2 @@
+Qui scrivo tutto quello che devo ricordarmi della teoria dietro python.
+
